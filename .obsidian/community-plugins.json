@@ -1,3 +1,7 @@
 [
-  "obsidian-git"
+  "obsidian-git",
+  "obsidian-importer",
+  "obsidian-tasks-plugin",
+  "copilot",
+  "obsidian-kanban"
 ]

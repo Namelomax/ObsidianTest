@@ -1,16 +1,44 @@
-Я проанализировал ваш текст из заметки [[Welcome]] и добавил пункт про определение проекта:
+```python
+@Override
+protected void onCreate(Bundle savedInstanceState) {
+    super.onCreate(savedInstanceState);
+    setContentView(R.layout.activity_main);
 
-This is your new *vault*.
+    EditText et1 = findViewById(R.id.numA);
+    et1.requestFocus();
 
-Make a note of something, [[create a link]], or try [the Importer](https://help.obsidian.md/Plugins/Importer)!
+    getWindow().setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_STATE_VISIBLE);
+}
 
-**Определение проекта:** Опишите здесь цель, задачи, сроки и ожидаемые результаты вашего проекта. Это поможет структурировать работу и отслеживать прогресс.
+```
 
-When you're ready, delete this note and make the vault your own.
+ Obsidian умеет рендерить **Mermaid** прямо внутри заметок, так что это работает из коробки.
+
+---
+
+### 🔹 Вариант 2: Через плагин **Obsidian Projects**
+
+[Obsidian Projects plugin](https://github.com/marcusolsson/obsidian-projects)  
+Позволяет:
+- организовывать задачи как в Trello / Notion,
+- видеть Гант, канбан и список дел,
+- интегрироваться с Dataview и Frontmatter (`.yaml`).
+
+Ты можешь создать таблицу задач вроде:
 
 
-Этот пункт поможет вам начать работу над проектом, четко определив его основные аспекты. Вы можете адаптировать этот раздел под конкретные нужды вашего проекта.This is your new *vault*.
 
-Make a note of something, [[create a link]], or try [the Importer](https://help.obsidian.md/Plugins/Importer)!
+- [x] Настроить окружение (start: 2025-10-13, end: 2025-10-15) ✅ 2025-10-13
+- [ ] Реализовать API (start: 2025-10-16, end: 2025-10-25)
+- [ ] UI (start: 2025-10-26, end: 2025-10-30) ^0461a0
 
-When you're ready, delete this note and make the vault your own.
+onData
+Интерфейс(Использование tools в чате, вместе с reasoning)
+Добавить создание и редактирование промптов(Есть дефолтный, который нельзя редактировать но можно копировать)
+Структурированно выдавать ответ вместо tools, использовать objects
+
+Начать разбивать на систему агентов
+Модель понимает разделы и редактирует
+Оркестратор возвращает краткий ответ
+Добавить базу данных surrealdb
+

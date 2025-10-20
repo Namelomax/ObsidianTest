@@ -4,27 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "f15876b0f5090efc",
+        "id": "84810e58c4eb538a",
         "type": "tabs",
         "children": [
           {
-            "id": "149a3d94200ebe4b",
+            "id": "5681e59822490e62",
             "type": "leaf",
             "state": {
-              "type": "kanban",
+              "type": "markdown",
               "state": {
-                "file": "Untitled Kanban.md",
-                "kanbanViewState": {
-                  "kanban-plugin": "board",
-                  "list-collapse": [
-                    false,
-                    false,
-                    false
-                  ]
-                }
+                "file": "Обучение.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-trello",
-              "title": "Untitled Kanban"
+              "icon": "lucide-file",
+              "title": "Обучение"
             }
           }
         ]
@@ -100,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Untitled.base",
+                "file": "Обучение.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -110,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Untitled"
+              "title": "Backlinks for Обучение"
             }
           },
           {
@@ -119,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Untitled.base",
+                "file": "Обучение.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Untitled"
+              "title": "Outgoing links from Обучение"
             }
           },
           {
@@ -148,13 +142,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Untitled.base",
+                "file": "Welcome.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Untitled"
+              "title": "Outline of Welcome"
             }
           },
           {
@@ -182,7 +176,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 390.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -196,18 +190,39 @@
       "obsidian-git:Open Git source control": false,
       "obsidian-importer:Open Importer": false,
       "copilot:Open Copilot Chat": false,
-      "obsidian-kanban:Create new board": false
+      "obsidian-kanban:Create new board": false,
+      "smart-gantt:Smart Gantt": false,
+      "vscode-editor:Create Code File": false,
+      "markwhen:Create new Markwhen file": false
     }
   },
-  "active": "149a3d94200ebe4b",
+  "active": "5681e59822490e62",
   "lastOpenFiles": [
-    "Welcome.md",
+    "Untitled Kanban.md",
+    "Untitled Kanban 1.md",
+    "Untitled Kanban 2.md",
+    "dfg.md",
+    "Обучение.md",
+    "src/chatbot.js",
     "Untitled.base",
     "Untitled.canvas",
-    "dfg.md",
-    "Untitled Kanban.md",
+    "chatbot.js",
+    "Название другой заметки.md",
+    "Название заметки.md",
+    "AlbedoBase_XL_SteamPunk_building_from_desert_3 1.jpg",
+    "Welcome.md",
+    "Markwhen/Markwhen 10-13-2025 16.43.04.mw",
+    "Markwhen/Markwhen 10-13-2025 16.35.45.mw.mw",
+    "Markwhen/Markwhen 10-13-2025 16.51.12.mw",
+    "Markwhen/Markwhen 10-13-2025 16.51.14.mw",
+    "Markwhen/Markwhen 10-13-2025 17.16.07.mw",
+    "Markwhen/Markwhen 10-20-2025 15.23.53.mw",
+    "Markwhen/Markwhen 10-20-2025 15.32.08.mw",
+    "Project A.md",
+    "Project A 1.md",
     "copilot/copilot-custom-prompts/Summarize.md",
     "copilot/copilot-custom-prompts/Simplify.md",
+    "dasd.md",
     "copilot/copilot-custom-prompts/Rewrite as tweet thread.md",
     "copilot/copilot-custom-prompts/Rewrite as tweet.md",
     "copilot/copilot-custom-prompts/Remove URLs.md",
@@ -218,9 +233,6 @@
     "copilot/copilot-custom-prompts/Emojify.md",
     "copilot/copilot-custom-prompts/Explain like I am 5.md",
     "copilot/copilot-custom-prompts/Translate to Chinese.md",
-    "copilot/copilot-custom-prompts/Fix grammar and spelling.md",
-    "copilot/copilot-custom-prompts",
-    "copilot",
-    "Untitled"
+    "copilot/copilot-custom-prompts/Fix grammar and spelling.md"
   ]
 }

@@ -1,9 +1,10 @@
 {
 	"nodes":[
-		{"id":"f9c36751613ed37c","type":"text","text":"asdas","x":-204,"y":-189,"width":250,"height":60},
 		{"id":"df00f56bde5d34d6","type":"text","text":"","x":-159,"y":-424,"width":250,"height":60,"color":"2"},
-		{"id":"bee786cd4d2b91e9","type":"text","text":"","x":265,"y":-484,"width":250,"height":60},
-		{"id":"4e0c2f0a22b3d4fe","x":-360,"y":-680,"width":250,"height":60,"type":"text","text":""}
+		{"id":"f9c36751613ed37c","type":"text","text":"asdas","x":-260,"y":-580,"width":250,"height":60},
+		{"id":"b7f627977fbefee8","type":"text","text":"[[Untitled Kanban]]","x":300,"y":-580,"width":250,"height":60},
+		{"id":"bee786cd4d2b91e9","type":"text","text":"[[Untitled.canvas|Untitled]]","x":265,"y":-300,"width":250,"height":60},
+		{"id":"4e0c2f0a22b3d4fe","type":"text","text":"","x":-360,"y":-740,"width":250,"height":60}
 	],
 	"edges":[
 		{"id":"e34fccf2ef62a2cf","fromNode":"f9c36751613ed37c","fromSide":"right","toNode":"bee786cd4d2b91e9","toSide":"left"}

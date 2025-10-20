@@ -1,0 +1,6 @@
+1/27/2025: [] An event can have a checkbox for completion
+  This is the description line for the event.
+  - A bullet inside the description
+
+1/27/2026: [x] Completed event
+  description: This event is marked completed (x inside brackets).

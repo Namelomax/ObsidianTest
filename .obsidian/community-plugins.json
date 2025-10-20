@@ -3,5 +3,8 @@
   "obsidian-importer",
   "obsidian-tasks-plugin",
   "copilot",
-  "obsidian-kanban"
+  "obsidian-kanban",
+  "smart-gantt",
+  "vscode-editor",
+  "markwhen"
 ]

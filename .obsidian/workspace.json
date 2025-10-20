@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Git.md",
+                "file": "Welcome.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Git"
+              "title": "Welcome"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Git.md",
+                "file": "Welcome.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Git"
+              "title": "Backlinks for Welcome"
             }
           },
           {
@@ -113,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Git.md",
+                "file": "Welcome.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Git"
+              "title": "Outgoing links from Welcome"
             }
           },
           {
@@ -198,27 +198,27 @@
   },
   "active": "5681e59822490e62",
   "lastOpenFiles": [
-    "Обучение.md",
-    "Git.md",
+    "src/chatbot.js",
+    "Markwhen/Markwhen 10-13-2025 16.43.04.mw",
     "Untitled Kanban.md",
+    "Welcome.md",
+    "dfg.md",
+    "Markwhen/Markwhen 10-20-2025 18.17.54.mw",
+    "Обучение.md",
+    "Название другой заметки.md",
+    "Git.md",
     "Untitled Kanban 1.md",
     "Untitled Kanban 2.md",
-    "dfg.md",
-    "src/chatbot.js",
     "Untitled.base",
     "Untitled.canvas",
     "chatbot.js",
-    "Название другой заметки.md",
     "Название заметки.md",
-    "AlbedoBase_XL_SteamPunk_building_from_desert_3 1.jpg",
-    "Welcome.md",
-    "Markwhen/Markwhen 10-13-2025 16.43.04.mw",
+    "src/AlbedoBase_XL_SteamPunk_building_from_desert_3 1.jpg",
     "Markwhen/Markwhen 10-13-2025 16.35.45.mw.mw",
     "Markwhen/Markwhen 10-13-2025 16.51.12.mw",
     "Markwhen/Markwhen 10-13-2025 16.51.14.mw",
     "Markwhen/Markwhen 10-13-2025 17.16.07.mw",
     "Markwhen/Markwhen 10-20-2025 15.23.53.mw",
-    "Markwhen/Markwhen 10-20-2025 15.32.08.mw",
     "Project A.md",
     "Project A 1.md",
     "copilot/copilot-custom-prompts/Summarize.md",

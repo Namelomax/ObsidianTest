@@ -13,7 +13,7 @@
   "azureOpenAIApiVersion": "",
   "azureOpenAIApiEmbeddingDeploymentName": "",
   "googleApiKey": "",
-  "openRouterAiApiKey": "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",
+  "openRouterAiApiKey": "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",
   "xaiApiKey": "",
   "mistralApiKey": "",
   "deepseekApiKey": "",
@@ -266,6 +266,16 @@
     },
     {
       "name": "z-ai/glm-4.5-air:free",
+      "provider": "openrouterai",
+      "enabled": true
+    },
+    {
+      "name": "cognitivecomputations/dolphin3.0-mistral-24b:free",
+      "provider": "openrouterai",
+      "enabled": true
+    },
+    {
+      "name": "qwen/qwen3-235b-a22b:free",
       "provider": "openrouterai",
       "enabled": true
     }
